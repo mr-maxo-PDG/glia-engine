@@ -1,0 +1,10 @@
+[package]
+name = "toy-station"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+glia-core = { path = "../glia-core" }
+glia-dsp = { path = "../glia-dsp" }

@@ -1,0 +1,12 @@
+[package]
+name = "glia-dsp"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[lib]
+doctest = false
+
+[dependencies]
+glia-core = { path = "../glia-core" }
