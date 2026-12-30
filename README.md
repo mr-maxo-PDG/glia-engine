@@ -32,6 +32,6 @@ The generator defines a song's elements, the rules for combining them, and how o
 - Adjust `Patch` values in `voice.rs` to change how the output sounds.
 - To add a part, add a method on `Song` that decides when it plays and call it from `Band::play`.
 
-## Licence
+## License
 
 Apache 2.0. See `LICENSE`.
